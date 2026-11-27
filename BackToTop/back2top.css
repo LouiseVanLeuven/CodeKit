@@ -1,0 +1,28 @@
+body{
+    font-family: sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #000000;
+    margin: 0;
+    background-color: mediumaquamarine;
+    height: 30000px; /*pour demo*/
+}
+
+body a{
+    text-decoration: none;
+    color: #000000;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+.back2top{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    display: none;
+}
+
+.back2top--show{
+    display: inline;
+}
